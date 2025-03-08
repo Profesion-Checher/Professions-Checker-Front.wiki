@@ -75,10 +75,15 @@ Para abordar este problema, se propone el desarrollo de un programa basado en in
 
 Persona	Contacto	Rol
 José Miguel Burgos Cuartas	301241 89 81 / 	Scrum Master
+
 Miguel Ángel Díaz Valencia	3044939765 / madiazv1@eafit.edu.co  	Arquitecto
+
 Marcela Londoño León	3041065984 / mlondonol@eafit.edu.co 	Tester
+
 Jerónimo Velasquez Escobar	3122970274 / jvelasquee@eafit.edu.co 	Desarrollador
+
 Mateo Rios 		Cliente/ Product Owner 
+
 
 1.3 Público objetivo y contexto
 El sistema está diseñado para ser utilizado por diferentes grupos de usuarios, cada uno con necesidades y objetivos específicos.
