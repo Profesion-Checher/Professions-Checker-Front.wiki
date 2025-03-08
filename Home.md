@@ -43,46 +43,46 @@ Versión 1.0
 
 
 
-Tabla de Contenidos
+**Tabla de Contenidos**
 
-Sección 1. Generalidades del proyecto
+**Sección 1. Generalidades del proyecto**
 
-1.1	Descripción del problema y su solución (software)
+**1.1	Descripción del problema y su solución (software)**
 
-1.2	Personas y roles del proyecto
+**1.2	Personas y roles del proyecto**
 
-1.4	Descripción del proceso de interacción
+**1.4	Descripción del proceso de interacción**
 
-1.5 Glosario de Términos
+**1.5 Glosario de Términos**
 
-Sección 2. Determinación de necesidades
+**Sección 2. Determinación de necesidades**
 
-Sección 3: User Story Mapping y backlog de producto
+**Sección 3: User Story Mapping y backlog de producto**
 
-3.1 Story mapping
+**3.1 Story mapping**
 
-3.2 Backlog de producto
+**3.2 Backlog de producto**
 
-Sección 4: Sprint Backlog
+**Sección 4: Sprint Backlog**
 
-Sección 5: Prototipos iniciales
+**Sección 5: Prototipos iniciales**
 
 
 
-TABLAS DE CONTENIDO PARA ANEXOS Y ELEMENTOS GRÁFICOS
+**TABLAS DE CONTENIDO PARA ANEXOS Y ELEMENTOS GRÁFICOS**
 
-Anexo 1. Story mapping
+**Anexo 1. Story mapping**
 
-Anexo 2. Backlog
+**Anexo 2. Backlog**
 
-Anexo 3. Mockup página de inicio.
+**Anexo 3. Mockup página de inicio.**
 
-Anexo 4. Mockup página de inicio de sesión.
+**Anexo 4. Mockup página de inicio de sesión.**
 
-Anexo 5. Mockup página de ver salarios.
+**Anexo 5. Mockup página de ver salarios.**
 
  
-Sección 1. Generalidades del proyecto
+**Sección 1. Generalidades del proyecto**
 
 1.1	Descripción del problema y su solución (software)
 Se requiere una herramienta para analizar la oferta y la demanda de las distintas carreras y especializaciones dentro de las profesiones afines con la tecnología. Actualmente, los estudiantes y profesionales enfrentan dificultades para identificar qué campos dentro del desarrollo tecnológico tienen mayor demanda en el mercado, cuáles ofrecen mejores salarios y qué tendencias emergentes están moldeando la industria.
@@ -159,7 +159,7 @@ Salario: Es la retribución económica que recibe un trabajador por la prestaci�
 
 Industria: Es el conjunto de actividades económicas que tienen el propósito de producir, transformar y distribuir bienes y servicios.
 
-Sección 2. Determinación de necesidades
+**Sección 2. Determinación de necesidades**
 
 Sesión	SESIÓN # 1, FECHA: 7/02/25
 
@@ -206,7 +206,7 @@ BÚSQUEDA DE UNIVERSIDAD
 
 
 
-Sección 3: User Story Mapping y backlog de producto
+**Sección 3: User Story Mapping y backlog de producto**
 
 3.1 Story mapping
 
@@ -225,13 +225,13 @@ https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3
 Anexo 2. Backlog
 
 https://github.com/orgs/Profesion-Checher/projects/1/views/1
-Sección 4: Sprint Backlog
+**Sección 4: Sprint Backlog**
 Para el sprint 1 se tiene descripción y criterio de aceptación en las historias de usuario, además se asignaron la persona que se va a encargar de hacerla, al ingresar al link se puede ver a detalle.
 https://github.com/orgs/Profesion-Checher/projects/1/views/1
 
 
 
-Sección 5: Prototipos/ mockups
+**Sección 5: Prototipos/ mockups**
 
 ![image](https://github.com/user-attachments/assets/e1981554-bee4-4687-9b99-c0794104b10d)
 
