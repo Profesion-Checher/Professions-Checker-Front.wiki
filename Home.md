@@ -1,4 +1,4 @@
-Welcome to the Professions-Checker-Front wiki!
+Bienvenidos a Professions-Checker wiki!
 
 
 
@@ -45,36 +45,37 @@ Versión 1.0
 
  
 Tabla de Contenidos
-Sección 1. Generalidades del proyecto	5
-1.1	Descripción del problema y su solución (software)	5
-1.2	Personas y roles del proyecto	5
-1.4	Descripción del proceso de interacción	5
-1.5 Glosario de Términos	6
-Sección 2. Determinación de necesidades	6
-Sección 3: User Story Mapping y backlog de producto	7
-3.1 Story mapping	7
-3.2 Backlog de producto	7
-Sección 4: Sprint Backlog	8
-Sección 5: Prototipos iniciales	9
+Sección 1. Generalidades del proyecto
+1.1	Descripción del problema y su solución (software)
+1.2	Personas y roles del proyecto
+1.4	Descripción del proceso de interacción
+1.5 Glosario de Términos
+Sección 2. Determinación de necesidades
+Sección 3: User Story Mapping y backlog de producto
+3.1 Story mapping
+3.2 Backlog de producto
+Sección 4: Sprint Backlog
+Sección 5: Prototipos iniciales
 
 
 
 TABLAS DE CONTENIDO PARA ANEXOS Y ELEMENTOS GRÁFICOS
-Anexo 1. Story mapping	9
-Anexo 2. Backlog	10
-Anexo 3. Mockup página de inicio.	11
-Anexo 4. Mockup página de inicio de sesión.	12
-Anexo 5. Mockup página de ver salarios.	13
+Anexo 1. Story mapping
+Anexo 2. Backlog
+Anexo 3. Mockup página de inicio.
+Anexo 4. Mockup página de inicio de sesión.
+Anexo 5. Mockup página de ver salarios.
 
  
 Sección 1. Generalidades del proyecto
 1.1	Descripción del problema y su solución (software)
 Se requiere una herramienta para analizar la oferta y la demanda de las distintas carreras y especializaciones dentro de las profesiones afines con la tecnología. Actualmente, los estudiantes y profesionales enfrentan dificultades para identificar qué campos dentro del desarrollo tecnológico tienen mayor demanda en el mercado, cuáles ofrecen mejores salarios y qué tendencias emergentes están moldeando la industria.
 Para abordar este problema, se propone el desarrollo de un programa basado en inteligencia artificial (IA) que recopile y analice información de diversas fuentes, como bases de datos y sitios web. Esta herramienta permitirá generar un análisis preciso del estado actual del mercado laboral, brindando a los usuarios datos relevantes sobre las especializaciones más solicitadas, mejor remuneradas y en crecimiento.
+
 1.2	Personas y roles del proyecto
 
 Persona	Contacto	Rol
-José Miguel Burgos Cuartas	301241 89 81 / 	Scrum Master
+José Miguel Burgos Cuartas	301241 89 81 / jmburgoc@eafit.edu.co	Scrum Master
 
 Miguel Ángel Díaz Valencia	3044939765 / madiazv1@eafit.edu.co  	Arquitecto
 
