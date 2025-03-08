@@ -1,4 +1,4 @@
-Bienvenidos a Professions-Checker wiki!
+Bienvenidos a la wiki de Professions-Checker!
 
 
 
@@ -188,20 +188,30 @@ BLOG
 
 -	https://universidadesyprofesiones.com/actualidad/las-10-carreras-con-mayor-demanda-en-el-mercado-laboral
  
+![image](https://github.com/user-attachments/assets/67dc8c76-5258-429c-84a0-f1ad213e40c3)
+
 
 ENCUESTA
 
 -	https://logrosperu.com/test-vocacional
+
+![image](https://github.com/user-attachments/assets/35f83c0c-42f6-459e-b2ba-f6b19e875533)
+
  
 BÚSQUEDA DE UNIVERSIDAD
 
 -	https://www.emagister.com/blog/titulaciones/bachillerato/estudiar-despues-bachillerato/
  
+![image](https://github.com/user-attachments/assets/55fc0e76-3d2b-4f75-aaec-c6c254a6e3ad)
+
 
 
 Sección 3: User Story Mapping y backlog de producto
 
 3.1 Story mapping
+
+![image](https://github.com/user-attachments/assets/187a7580-8e0c-4a95-b6da-bd323c92dbe9)
+
  
 Anexo 1. Story mapping
 
@@ -209,7 +219,9 @@ https://miro.com/welcomeonboard/QXFkNEVUS3hRc3M0Y2F5aDEvTDZmMCtnU09LajhZQnI4N1k3
 
 3.2 Backlog de producto
 
+![image](https://github.com/user-attachments/assets/3c940cee-b236-4f1b-acd5-dc251d03c4a8)
  
+
 Anexo 2. Backlog
 
 https://github.com/orgs/Profesion-Checher/projects/1/views/1
@@ -221,10 +233,18 @@ https://github.com/orgs/Profesion-Checher/projects/1/views/1
 
 Sección 5: Prototipos/ mockups
 
+![image](https://github.com/user-attachments/assets/e1981554-bee4-4687-9b99-c0794104b10d)
+
  
 Anexo 3. Mockup página de inicio.
+
+![image](https://github.com/user-attachments/assets/c5d1aaba-ce91-4b9a-9723-f0dc1b11602a)
+
  
 Anexo 4. Mockup página de inicio de sesión.
+
+![image](https://github.com/user-attachments/assets/e4527d8c-d0b9-40d4-a640-245e8110cff8)
+
  
 Anexo 5. Mockup página de ver salarios.
 
