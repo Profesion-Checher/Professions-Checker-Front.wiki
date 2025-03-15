@@ -29,3 +29,13 @@ Este componente muestra información detallada sobre una profesión. Se validaro
   - Nombre de la profesión.
   - Salario actual en formato de moneda.
   - Nivel de experiencia.
+
+### 2️⃣ `ProfessionBarView.vue`
+Este componente representa una barra con información resumida de una profesión. Los tests incluyen:
+
+- ✅ **Renderiza la información correcta.**  
+  *Verifica que los `props` pasados al componente se reflejan correctamente en la UI.*
+  
+  - Nombre de la profesión.
+  - Salario actual en formato de moneda.
+
