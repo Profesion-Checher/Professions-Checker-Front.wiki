@@ -2,7 +2,7 @@
 
 Cada página o componente tiene su propio test para garantizar que la información se muestra correctamente y que la aplicación funciona según lo esperado.
 
-## 📌 Tests por Componente
+## 📌 Tests por Página
 
 ### 1️⃣ `ProfessionList.vue`
 Este componente es responsable de mostrar la lista de profesiones. Se realizaron los siguientes tests:
@@ -18,7 +18,9 @@ Este componente es responsable de mostrar la lista de profesiones. Se realizaron
 
 ---
 
-### 2️⃣ `ProfessionCard.vue`
+## 📌 Tests por Componente
+
+### 1️⃣ `ProfessionCard.vue`
 Este componente muestra información detallada sobre una profesión. Se validaron los siguientes aspectos:
 
 - ✅ **Muestra la información correcta de la profesión.**  
