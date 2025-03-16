@@ -1,10 +1,10 @@
-# 🧪 Testeo del Frontend de Professions Checker
+# Testeo del Frontend de Professions Checker
 
 Cada página o componente tiene su propio test para garantizar que la información se muestra correctamente y que la aplicación funciona según lo esperado.
 
-## 📌 Tests por Página
+## Tests por Página
 
-### 1️⃣ `ProfessionList.vue`
+### `ProfessionList.vue`
 Este componente es responsable de mostrar la lista de profesiones. Se realizaron los siguientes tests:
 
 - ✅ **Muestra `"Cargando..."` mientras se obtienen los datos.**  
@@ -18,9 +18,9 @@ Este componente es responsable de mostrar la lista de profesiones. Se realizaron
 
 ---
 
-## 📌 Tests por Componente
+## Tests por Componente
 
-### 1️⃣ `ProfessionCard.vue`
+### `ProfessionCard.vue`
 Este componente muestra información detallada sobre una profesión. Se validaron los siguientes aspectos:
 
 - ✅ **Muestra la información correcta de la profesión.**  
@@ -30,7 +30,7 @@ Este componente muestra información detallada sobre una profesión. Se validaro
   - Salario actual en formato de moneda.
   - Nivel de experiencia.
 
-### 2️⃣ `ProfessionBarView.vue`
+### `ProfessionBarView.vue`
 Este componente representa una barra con información resumida de una profesión. Los tests incluyen:
 
 - ✅ **Renderiza la información correcta.**  
