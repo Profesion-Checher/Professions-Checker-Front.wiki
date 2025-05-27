@@ -39,3 +39,25 @@ Este componente representa una barra con información resumida de una profesión
   - Nombre de la profesión.
   - Salario actual en formato de moneda.
 
+---
+## Cómo ejecutar los tests
+Desde la raíz del proyecto:
+```bash
+npm run test
+```
+Resultados:
+```bash
+✓ ProfessionList.vue › Muestra "Cargando..." mientras se obtienen los datos
+✓ ProfessionList.vue › Muestra la lista de profesiones después de cargar los datos
+✓ ProfessionList.vue › Verifica que los salarios actuales sean correctos
+✓ ProfessionCard.vue › Muestra la información correcta de la profesión
+✓ ProfessionBarView.vue › Renderiza la información correcta
+
+Test Files  3 passed (3)
+      Tests  5 passed (5)
+   Start Time  14:22:01
+   Duration    1.46s
+```
+
+
+
